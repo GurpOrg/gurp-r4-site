@@ -1,0 +1,8 @@
+name: gurp-r4-gurp-r4-18c628 log check
+on: push
+jobs:
+  note:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print harmless canary
+        run: echo 'Gurp sandbox harmless action canary gurp-canary-b828be73c9e03d1632d093ed'
