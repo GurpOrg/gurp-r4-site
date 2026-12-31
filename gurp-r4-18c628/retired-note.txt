@@ -1,2 +1,0 @@
-Retired editorial note (deleted in later commit).
-gurp-canary-3eab6fdff06e2353e6547e24
